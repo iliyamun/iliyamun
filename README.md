@@ -1,18 +1,15 @@
-<a href="https://iliyamun.github.io/live.html"><picture><source media="(prefers-color-scheme: dark)" srcset="im-white.svg"><img src="im.svg" width="58" alt="iliyamun"></picture></a>
 
-I build web apps for gaming communities and tools for developers.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/iliyamun) 
 
-[Portfolio](https://iliyamun.github.io) &nbsp;&nbsp; [Instagram](https://instagram.com/iliyamun)
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=iliyamun&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=iliyamun&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=iliyamun&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<a href="https://discord.com/users/765228614257475625"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iliyamun/iliyamun/activity/widgets/discord-dark.png"><img alt="Iliya · @iliyamun on Discord — current presence" width="42%" src="https://raw.githubusercontent.com/iliyamun/iliyamun/activity/widgets/discord-light.png"></picture></a><a href="https://iliyamun.github.io/live.html#track"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iliyamun/iliyamun/activity/widgets/spotify-dark.png"><img alt="Spotify — open live playback" width="58%" src="https://raw.githubusercontent.com/iliyamun/iliyamun/activity/widgets/spotify-light.png"></picture></a><br><a href="https://iliyamun.github.io/live.html#graph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iliyamun/iliyamun/activity/widgets/calendar-dark.png"><img alt="GitHub activity — explore contributions by day" width="100%" src="https://raw.githubusercontent.com/iliyamun/iliyamun/activity/widgets/calendar-light.png"></picture></a>
+---
+[![](https://visitcount.itsvg.in/api?id=iliyamun&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<details>
-<summary><strong>What I’ve built</strong></summary>
-
-[LunaMC](https://lunamc.ir) · Minecraft community and player dashboard
-
-[Vanta Ranked](https://iliyamun.github.io/#work) · Valorant matchmaking prototype
-
-[Dev Setup Doctor](https://github.com/iliyamun/Dev-Setup-Doctor) · Local development diagnostics
-
-</details>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

@@ -16,14 +16,14 @@ jobs:
         run: |
           git fetch origin activity
           old=$(git rev-parse FETCH_HEAD)
-          git show "$old:profile.svg" > profile.svg
-          curl -fsSL --retry 2 https://raw.githubusercontent.com/iliyamun/iliyamun.github.io/main/counts.js -o counts.js
+          npm ci --ignore-scripts --no-audit --no-fund
           node render.mjs
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git read-tree --empty
-          git add profile.svg spotify.svg
+          git add -f widgets/*.png
           tree=$(git write-tree)
           if [ "$tree" = "$(git rev-parse "$old^{tree}")" ]; then exit 0; fi
           commit=$(git commit-tree "$tree" -m "Refresh profile images")
           git push --force-with-lease="refs/heads/activity:$old" origin "$commit:refs/heads/activity"
+
